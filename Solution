@@ -1,1 +1,2 @@
-# MSC_Nastran_Solving_Error109
+If you run Nastran directly using an INCLUDE file that still contains CEND and ENDDATA statements, the solver will fail. 
+Check and edit the included bulk data file by commenting out CEND and ENDDATA with $.
